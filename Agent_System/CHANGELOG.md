@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added a one-way, preview-first synchronization policy for the local history repository.
 - Added dedicated ChatGPT Project and Claude Project/Claude Code entry points.
 - Added platform-specific guidance for file context, memory, agent availability, persistence, and instruction boundaries.
 - Added ChatGPT and Claude entry points to the project manifest and setup documentation.

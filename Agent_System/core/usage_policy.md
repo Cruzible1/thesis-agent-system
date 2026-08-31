@@ -61,6 +61,16 @@ De-escalate when the task is isolated, reversible, low-impact, well-specified, a
 - Keep internal activity out of durable records.
 - Material conclusions must be traceable to evidence and an originating task/run.
 
+## Repository synchronization rule
+
+- A material change to the agent system's core principles must be reflected in the local history repository during the same work session.
+- Core principles include agent rules and responsibilities, architecture, initialization behavior, usage and context policy, model-selection policy, evidence requirements, approval boundaries, and canonical templates.
+- Synchronization is one-way from the working source into the history repository.
+- Only `Agent_System`, `Project_Template`, `Archive`, and `Projects/Thesis_Project` are approved for synchronization.
+- Other projects, secrets, credentials, private keys, raw runtime logs, caches, and local-only state must not be synchronized.
+- Synchronization must be previewed and reviewed before it is applied. Commits and pushes remain deliberate manual actions.
+- The complete procedure and path boundaries are defined in the repository-root `SYNC_POLICY.md`.
+
 ## Stop conditions
 
 Stop and surface the issue when:
